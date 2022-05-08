@@ -1,1 +1,1 @@
-Welcome to the htmlmodule wiki!
+  * [[Getting started]]

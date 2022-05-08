@@ -23,17 +23,17 @@ npm install htmlmodule
 Just use global `htmlmodule`:
 
 ```js
-const { HtmlDiv } = htmlmodule
+const { HtmlA } = htmlmodule
 ```
 
-### In CommonJs
+### In CommonJS
 
 ```js
-const { HtmlDiv } = require('htmlmodule')
+const { HtmlA } = require('htmlmodule')
 ```
 
 ### In ES2015
 
 ```js
-import { HtmlDiv } from 'htmlmodule'
+import { HtmlA } from 'htmlmodule'
 ```
